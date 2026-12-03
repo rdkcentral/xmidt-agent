@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/xmidt-org/xmidt-agent/internal/wrpkit"
+	"github.com/rdkcentral/xmidt-agent/internal/wrpkit"
 )
 
 type optionFunc func(*PubSub) error

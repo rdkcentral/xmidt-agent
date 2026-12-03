@@ -18,10 +18,10 @@ import (
 
 	quic "github.com/quic-go/quic-go"
 
+	"github.com/rdkcentral/xmidt-agent/internal/event"
 	"github.com/xmidt-org/eventor"
 	"github.com/xmidt-org/retry"
 	"github.com/xmidt-org/wrp-go/v5"
-	"github.com/xmidt-org/xmidt-agent/internal/event"
 )
 
 const (

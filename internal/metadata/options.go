@@ -8,7 +8,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/xmidt-org/xmidt-agent/internal/net"
+	"github.com/rdkcentral/xmidt-agent/internal/net"
 )
 
 var (

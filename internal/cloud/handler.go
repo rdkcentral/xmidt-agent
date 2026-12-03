@@ -4,7 +4,7 @@
 package cloud
 
 import (
-	"github.com/xmidt-org/xmidt-agent/internal/event"
+	"github.com/rdkcentral/xmidt-agent/internal/event"
 )
 
 // Handler interface is used to handle networking calls to and from the cloud in a similar way

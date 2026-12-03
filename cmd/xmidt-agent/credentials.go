@@ -10,9 +10,9 @@ import (
 	"go.uber.org/fx"
 	"go.uber.org/zap"
 
-	"github.com/xmidt-org/xmidt-agent/internal/credentials"
-	"github.com/xmidt-org/xmidt-agent/internal/credentials/event"
-	"github.com/xmidt-org/xmidt-agent/internal/fs"
+	"github.com/rdkcentral/xmidt-agent/internal/credentials"
+	"github.com/rdkcentral/xmidt-agent/internal/credentials/event"
+	"github.com/rdkcentral/xmidt-agent/internal/fs"
 )
 
 const (

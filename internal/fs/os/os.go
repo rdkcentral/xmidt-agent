@@ -8,7 +8,7 @@ import (
 	"os"
 	"path/filepath"
 
-	xafs "github.com/xmidt-org/xmidt-agent/internal/fs"
+	xafs "github.com/rdkcentral/xmidt-agent/internal/fs"
 )
 
 // Provide the os implementation of the internal FS interface.

@@ -11,8 +11,8 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	xafs "github.com/xmidt-org/xmidt-agent/internal/fs"
-	"github.com/xmidt-org/xmidt-agent/internal/fs/mem"
+	xafs "github.com/rdkcentral/xmidt-agent/internal/fs"
+	"github.com/rdkcentral/xmidt-agent/internal/fs/mem"
 )
 
 var (

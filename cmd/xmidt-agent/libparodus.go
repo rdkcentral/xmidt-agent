@@ -8,8 +8,8 @@ import (
 
 	"go.uber.org/fx"
 
-	"github.com/xmidt-org/xmidt-agent/internal/adapters/libparodus"
-	"github.com/xmidt-org/xmidt-agent/internal/pubsub"
+	"github.com/rdkcentral/xmidt-agent/internal/adapters/libparodus"
+	"github.com/rdkcentral/xmidt-agent/internal/pubsub"
 )
 
 type libParodusIn struct {
