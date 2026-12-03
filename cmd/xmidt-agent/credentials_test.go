@@ -10,7 +10,7 @@ import (
 	"go.uber.org/zap"
 	"go.uber.org/zap/zaptest/observer"
 
-	"github.com/xmidt-org/xmidt-agent/internal/credentials"
+	"github.com/rdkcentral/xmidt-agent/internal/credentials"
 )
 
 func Test_provideCredentials(t *testing.T) {

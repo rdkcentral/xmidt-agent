@@ -8,8 +8,8 @@ import (
 	"fmt"
 	"strings"
 
+	"github.com/rdkcentral/xmidt-agent/internal/wrpkit"
 	"github.com/xmidt-org/wrp-go/v5"
-	"github.com/xmidt-org/xmidt-agent/internal/wrpkit"
 )
 
 var (

@@ -8,8 +8,8 @@ import (
 
 	"go.uber.org/fx"
 
-	"github.com/xmidt-org/xmidt-agent/internal/fs"
-	"github.com/xmidt-org/xmidt-agent/internal/fs/os"
+	"github.com/rdkcentral/xmidt-agent/internal/fs"
+	"github.com/rdkcentral/xmidt-agent/internal/fs/os"
 )
 
 func fsProvide() fx.Option {

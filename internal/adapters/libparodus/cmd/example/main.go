@@ -9,9 +9,9 @@ import (
 
 	"github.com/alecthomas/kong"
 
+	"github.com/rdkcentral/xmidt-agent/internal/adapters/libparodus"
+	"github.com/rdkcentral/xmidt-agent/internal/pubsub"
 	"github.com/xmidt-org/wrp-go/v5"
-	"github.com/xmidt-org/xmidt-agent/internal/adapters/libparodus"
-	"github.com/xmidt-org/xmidt-agent/internal/pubsub"
 )
 
 type CLI struct {

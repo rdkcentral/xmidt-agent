@@ -7,10 +7,10 @@ import (
 	"errors"
 	"sync"
 
+	"github.com/rdkcentral/xmidt-agent/internal/event"
+	"github.com/rdkcentral/xmidt-agent/internal/wrpkit"
 	"github.com/xmidt-org/eventor"
 	"github.com/xmidt-org/wrp-go/v5"
-	"github.com/xmidt-org/xmidt-agent/internal/event"
-	"github.com/xmidt-org/xmidt-agent/internal/wrpkit"
 )
 
 var (

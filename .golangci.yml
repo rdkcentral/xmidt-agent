@@ -108,7 +108,7 @@ formatters:
       sections:
         - standard
         - default
-        - prefix(github.com/xmidt-org)
+        - prefix(github.com/rdkcentral,github.com/xmidt-org)
   exclusions:
     generated: lax
     paths:

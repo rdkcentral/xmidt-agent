@@ -9,8 +9,8 @@ import (
 	"os"
 	"time"
 
-	"github.com/xmidt-org/xmidt-agent/internal/jwtxt"
-	"github.com/xmidt-org/xmidt-agent/internal/jwtxt/event"
+	"github.com/rdkcentral/xmidt-agent/internal/jwtxt"
+	"github.com/rdkcentral/xmidt-agent/internal/jwtxt/event"
 )
 
 func main() {

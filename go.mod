@@ -1,4 +1,4 @@
-module github.com/xmidt-org/xmidt-agent
+module github.com/rdkcentral/xmidt-agent
 
 go 1.26.5
 

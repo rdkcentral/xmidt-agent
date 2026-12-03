@@ -15,9 +15,9 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
+	"github.com/rdkcentral/xmidt-agent/internal/credentials/event"
+	"github.com/rdkcentral/xmidt-agent/internal/fs/mem"
 	"github.com/xmidt-org/wrp-go/v5"
-	"github.com/xmidt-org/xmidt-agent/internal/credentials/event"
-	"github.com/xmidt-org/xmidt-agent/internal/fs/mem"
 )
 
 func TestNew(t *testing.T) {

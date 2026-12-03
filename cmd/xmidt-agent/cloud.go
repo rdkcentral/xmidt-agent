@@ -9,11 +9,11 @@ import (
 	"go.uber.org/fx"
 	"go.uber.org/zap"
 
-	"github.com/xmidt-org/xmidt-agent/internal/cloud"
-	"github.com/xmidt-org/xmidt-agent/internal/event"
-	"github.com/xmidt-org/xmidt-agent/internal/quic"
-	"github.com/xmidt-org/xmidt-agent/internal/websocket"
-	"github.com/xmidt-org/xmidt-agent/internal/wrpkit"
+	"github.com/rdkcentral/xmidt-agent/internal/cloud"
+	"github.com/rdkcentral/xmidt-agent/internal/event"
+	"github.com/rdkcentral/xmidt-agent/internal/quic"
+	"github.com/rdkcentral/xmidt-agent/internal/websocket"
+	"github.com/rdkcentral/xmidt-agent/internal/wrpkit"
 )
 
 var (

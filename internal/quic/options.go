@@ -9,9 +9,9 @@ import (
 	"net/http"
 	"time"
 
+	"github.com/rdkcentral/xmidt-agent/internal/event"
 	"github.com/xmidt-org/retry"
 	"github.com/xmidt-org/wrp-go/v5"
-	"github.com/xmidt-org/xmidt-agent/internal/event"
 )
 
 // DeviceID sets the device ID for the WS connection.

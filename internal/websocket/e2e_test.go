@@ -20,10 +20,10 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
+	"github.com/rdkcentral/xmidt-agent/internal/event"
+	ws "github.com/rdkcentral/xmidt-agent/internal/websocket"
 	"github.com/xmidt-org/retry"
 	"github.com/xmidt-org/wrp-go/v5"
-	"github.com/xmidt-org/xmidt-agent/internal/event"
-	ws "github.com/xmidt-org/xmidt-agent/internal/websocket"
 )
 
 func TestEndToEnd(t *testing.T) {

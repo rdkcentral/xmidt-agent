@@ -8,8 +8,8 @@ import (
 
 	"go.uber.org/fx"
 
-	"github.com/xmidt-org/xmidt-agent/internal/metadata"
-	"github.com/xmidt-org/xmidt-agent/internal/net"
+	"github.com/rdkcentral/xmidt-agent/internal/metadata"
+	"github.com/rdkcentral/xmidt-agent/internal/net"
 )
 
 type metadataIn struct {

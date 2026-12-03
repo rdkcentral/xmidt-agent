@@ -25,9 +25,9 @@ import (
 	"github.com/quic-go/quic-go/http3"
 	"github.com/stretchr/testify/suite"
 
+	"github.com/rdkcentral/xmidt-agent/internal/event"
 	"github.com/xmidt-org/retry"
 	"github.com/xmidt-org/wrp-go/v5"
-	"github.com/xmidt-org/xmidt-agent/internal/event"
 )
 
 type key string
@@ -106,6 +106,7 @@ func listenForMessageFromClient(conn *quic.Conn, suite *EToESuite, ctx context.C
 	stream, err := conn.AcceptStream(ctx)
 	if err != nil {
 		fmt.Printf("error accepting stream  %s", err)
+		return err
 	}
 	fmt.Println("accepted stream")
 	defer stream.Close()

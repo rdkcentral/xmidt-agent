@@ -11,12 +11,12 @@ import (
 	"go.uber.org/fx"
 	"go.uber.org/zap"
 
+	"github.com/rdkcentral/xmidt-agent/internal/credentials"
+	"github.com/rdkcentral/xmidt-agent/internal/event"
+	"github.com/rdkcentral/xmidt-agent/internal/jwtxt"
+	"github.com/rdkcentral/xmidt-agent/internal/metadata"
+	"github.com/rdkcentral/xmidt-agent/internal/quic"
 	"github.com/xmidt-org/wrp-go/v5"
-	"github.com/xmidt-org/xmidt-agent/internal/credentials"
-	"github.com/xmidt-org/xmidt-agent/internal/event"
-	"github.com/xmidt-org/xmidt-agent/internal/jwtxt"
-	"github.com/xmidt-org/xmidt-agent/internal/metadata"
-	"github.com/xmidt-org/xmidt-agent/internal/quic"
 )
 
 var (

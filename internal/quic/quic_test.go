@@ -18,10 +18,10 @@ import (
 	mock "github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/suite"
 
+	"github.com/rdkcentral/xmidt-agent/internal/event"
+	mockevent "github.com/rdkcentral/xmidt-agent/internal/mocks/event"
 	"github.com/xmidt-org/retry"
 	"github.com/xmidt-org/wrp-go/v5"
-	"github.com/xmidt-org/xmidt-agent/internal/event"
-	mockevent "github.com/xmidt-org/xmidt-agent/internal/mocks/event"
 )
 
 var (

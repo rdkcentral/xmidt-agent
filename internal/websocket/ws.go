@@ -14,11 +14,11 @@ import (
 
 	"github.com/coder/websocket"
 
+	"github.com/rdkcentral/xmidt-agent/internal/event"
 	"github.com/xmidt-org/arrange/arrangehttp"
 	"github.com/xmidt-org/eventor"
 	"github.com/xmidt-org/retry"
 	"github.com/xmidt-org/wrp-go/v5"
-	"github.com/xmidt-org/xmidt-agent/internal/event"
 )
 
 const (
