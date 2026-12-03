@@ -11,9 +11,9 @@ import (
 	"go.uber.org/fx"
 	"go.uber.org/zap"
 
+	"github.com/rdkcentral/wrp-go/v5"
 	"github.com/rdkcentral/xmidt-agent/internal/jwtxt"
 	"github.com/rdkcentral/xmidt-agent/internal/jwtxt/event"
-	"github.com/xmidt-org/wrp-go/v5"
 )
 
 type instructionsIn struct {

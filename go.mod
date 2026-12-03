@@ -12,13 +12,13 @@ require (
 	github.com/goschtalt/yaml-decoder v0.0.1
 	github.com/goschtalt/yaml-encoder v0.0.4
 	github.com/lestrrat-go/jwx/v2 v2.1.7
+	github.com/rdkcentral/arrange v0.5.15
+	github.com/rdkcentral/eventor v1.0.55
+	github.com/rdkcentral/retry v0.0.12
+	github.com/rdkcentral/wrp-go/v5 v5.4.9
 	github.com/stretchr/testify v1.12.1
 	github.com/tinylib/msgp v1.6.5
-	github.com/xmidt-org/arrange v0.5.12
-	github.com/xmidt-org/eventor v1.0.54
-	github.com/xmidt-org/retry v0.0.9
 	github.com/xmidt-org/sallust v0.2.11
-	github.com/xmidt-org/wrp-go/v5 v5.4.7
 	go.nanomsg.org/mangos/v3 v3.6.0
 	go.uber.org/fx v1.24.0
 	go.uber.org/zap v1.28.0
@@ -48,7 +48,7 @@ require (
 	github.com/quic-go/quic-go v0.66.0
 	github.com/segmentio/asm v1.2.1 // indirect
 	github.com/stretchr/objx v0.5.3 // indirect
-	github.com/xmidt-org/httpaux v0.4.6 // indirect
+	github.com/xmidt-org/httpaux v0.4.7 // indirect
 	go.uber.org/dig v1.19.0 // indirect
 	go.uber.org/multierr v1.11.0 // indirect
 	golang.org/x/crypto v0.58.0 // indirect

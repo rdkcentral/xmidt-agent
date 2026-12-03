@@ -18,14 +18,14 @@ import (
 	_ "github.com/goschtalt/yaml-encoder"
 	"gopkg.in/dealancer/validate.v2"
 
+	"github.com/rdkcentral/arrange/arrangehttp"
+	"github.com/rdkcentral/retry"
+	"github.com/rdkcentral/wrp-go/v5"
 	"github.com/rdkcentral/xmidt-agent/internal/configuration"
 	"github.com/rdkcentral/xmidt-agent/internal/net"
 	myquic "github.com/rdkcentral/xmidt-agent/internal/quic"
 	"github.com/rdkcentral/xmidt-agent/internal/wrphandlers/qos"
-	"github.com/xmidt-org/arrange/arrangehttp"
-	"github.com/xmidt-org/retry"
 	"github.com/xmidt-org/sallust"
-	"github.com/xmidt-org/wrp-go/v5"
 )
 
 //go:embed default-config.yaml

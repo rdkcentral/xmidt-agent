@@ -14,10 +14,10 @@ import (
 	"github.com/alecthomas/kong"
 	"github.com/quic-go/quic-go"
 
+	"github.com/rdkcentral/retry"
+	"github.com/rdkcentral/wrp-go/v5"
 	"github.com/rdkcentral/xmidt-agent/internal/event"
 	myquic "github.com/rdkcentral/xmidt-agent/internal/quic"
-	"github.com/xmidt-org/retry"
-	"github.com/xmidt-org/wrp-go/v5"
 )
 
 // CLI is the structure that is used to capture the command line arguments.

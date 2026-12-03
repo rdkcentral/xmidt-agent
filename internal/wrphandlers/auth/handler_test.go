@@ -9,9 +9,9 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
+	"github.com/rdkcentral/wrp-go/v5"
 	"github.com/rdkcentral/xmidt-agent/internal/wrphandlers/auth"
 	"github.com/rdkcentral/xmidt-agent/internal/wrpkit"
-	"github.com/xmidt-org/wrp-go/v5"
 )
 
 func TestHandler_HandleWrp(t *testing.T) {

@@ -13,8 +13,8 @@ import (
 	"go.nanomsg.org/mangos/v3/protocol/pull"
 	_ "go.nanomsg.org/mangos/v3/transport/tcp" // register transports
 
+	"github.com/rdkcentral/wrp-go/v5"
 	"github.com/rdkcentral/xmidt-agent/internal/pubsub"
-	"github.com/xmidt-org/wrp-go/v5"
 )
 
 var (

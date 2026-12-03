@@ -18,8 +18,8 @@ import (
 	"github.com/lestrrat-go/jwx/v2/jws"
 	"github.com/lestrrat-go/jwx/v2/jwt"
 
+	"github.com/rdkcentral/eventor"
 	"github.com/rdkcentral/xmidt-agent/internal/jwtxt/event"
-	"github.com/xmidt-org/eventor"
 )
 
 var (

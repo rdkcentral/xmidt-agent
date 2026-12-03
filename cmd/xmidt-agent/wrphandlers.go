@@ -8,6 +8,7 @@ import (
 	"go.uber.org/fx"
 	"go.uber.org/zap"
 
+	"github.com/rdkcentral/wrp-go/v5"
 	"github.com/rdkcentral/xmidt-agent/internal/cloud"
 	"github.com/rdkcentral/xmidt-agent/internal/event"
 	"github.com/rdkcentral/xmidt-agent/internal/loglevel"
@@ -20,7 +21,6 @@ import (
 	"github.com/rdkcentral/xmidt-agent/internal/wrphandlers/qos"
 	"github.com/rdkcentral/xmidt-agent/internal/wrphandlers/xmidt_agent_crud"
 	"github.com/rdkcentral/xmidt-agent/internal/wrpkit"
-	"github.com/xmidt-org/wrp-go/v5"
 )
 
 var (

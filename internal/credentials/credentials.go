@@ -15,11 +15,11 @@ import (
 
 	"github.com/google/uuid"
 
+	"github.com/rdkcentral/eventor"
+	"github.com/rdkcentral/wrp-go/v5"
 	"github.com/rdkcentral/xmidt-agent/internal/credentials/event"
 	"github.com/rdkcentral/xmidt-agent/internal/credentials/internal/storage"
 	"github.com/rdkcentral/xmidt-agent/internal/fs"
-	"github.com/xmidt-org/eventor"
-	"github.com/xmidt-org/wrp-go/v5"
 )
 
 var (

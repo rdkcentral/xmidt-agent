@@ -6,7 +6,7 @@ package wrpkit
 import (
 	"errors"
 
-	"github.com/xmidt-org/wrp-go/v5"
+	"github.com/rdkcentral/wrp-go/v5"
 )
 
 var (

@@ -5,8 +5,8 @@ package cloud
 import (
 	"github.com/stretchr/testify/mock"
 
+	"github.com/rdkcentral/wrp-go/v5"
 	"github.com/rdkcentral/xmidt-agent/internal/event"
-	"github.com/xmidt-org/wrp-go/v5"
 )
 
 type MockCloudHandler struct {
