@@ -16,12 +16,12 @@ import (
 	"go.uber.org/fx/fxevent"
 	"go.uber.org/zap"
 
+	"github.com/rdkcentral/sallust"
 	"github.com/rdkcentral/xmidt-agent/internal/adapters/libparodus"
 	"github.com/rdkcentral/xmidt-agent/internal/cloud"
 	"github.com/rdkcentral/xmidt-agent/internal/credentials"
 	"github.com/rdkcentral/xmidt-agent/internal/loglevel"
 	"github.com/rdkcentral/xmidt-agent/internal/wrphandlers/qos"
-	"github.com/xmidt-org/sallust"
 )
 
 const (

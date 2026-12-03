@@ -15,10 +15,10 @@ require (
 	github.com/rdkcentral/arrange v0.5.15
 	github.com/rdkcentral/eventor v1.0.55
 	github.com/rdkcentral/retry v0.0.12
+	github.com/rdkcentral/sallust v0.2.12
 	github.com/rdkcentral/wrp-go/v5 v5.4.9
 	github.com/stretchr/testify v1.12.1
 	github.com/tinylib/msgp v1.6.5
-	github.com/xmidt-org/sallust v0.2.11
 	go.nanomsg.org/mangos/v3 v3.6.0
 	go.uber.org/fx v1.24.0
 	go.uber.org/zap v1.28.0

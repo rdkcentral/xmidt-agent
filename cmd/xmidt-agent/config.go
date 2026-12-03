@@ -20,12 +20,12 @@ import (
 
 	"github.com/rdkcentral/arrange/arrangehttp"
 	"github.com/rdkcentral/retry"
+	"github.com/rdkcentral/sallust"
 	"github.com/rdkcentral/wrp-go/v5"
 	"github.com/rdkcentral/xmidt-agent/internal/configuration"
 	"github.com/rdkcentral/xmidt-agent/internal/net"
 	myquic "github.com/rdkcentral/xmidt-agent/internal/quic"
 	"github.com/rdkcentral/xmidt-agent/internal/wrphandlers/qos"
-	"github.com/xmidt-org/sallust"
 )
 
 //go:embed default-config.yaml
