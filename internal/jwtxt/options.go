@@ -12,8 +12,8 @@ import (
 	"github.com/lestrrat-go/jwx/v2/jwk"
 	"github.com/lestrrat-go/jwx/v2/jws"
 
+	"github.com/rdkcentral/wrp-go/v5"
 	"github.com/rdkcentral/xmidt-agent/internal/jwtxt/event"
-	"github.com/xmidt-org/wrp-go/v5"
 )
 
 // Option is a functional option for the Instructions constructor.

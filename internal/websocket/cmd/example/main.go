@@ -10,9 +10,9 @@ import (
 
 	"github.com/alecthomas/kong"
 
+	"github.com/rdkcentral/wrp-go/v5"
 	"github.com/rdkcentral/xmidt-agent/internal/event"
 	"github.com/rdkcentral/xmidt-agent/internal/websocket"
-	"github.com/xmidt-org/wrp-go/v5"
 )
 
 // CLI is the structure that is used to capture the command line arguments.

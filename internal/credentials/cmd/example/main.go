@@ -17,9 +17,9 @@ import (
 	"github.com/lestrrat-go/jwx/v2/jws"
 	"github.com/lestrrat-go/jwx/v2/jwt"
 
+	"github.com/rdkcentral/wrp-go/v5"
 	cred "github.com/rdkcentral/xmidt-agent/internal/credentials"
 	"github.com/rdkcentral/xmidt-agent/internal/credentials/event"
-	"github.com/xmidt-org/wrp-go/v5"
 )
 
 type CLI struct {

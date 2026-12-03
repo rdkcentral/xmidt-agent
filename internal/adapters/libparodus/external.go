@@ -12,9 +12,9 @@ import (
 	"go.nanomsg.org/mangos/v3/protocol"
 	"go.nanomsg.org/mangos/v3/protocol/push"
 
+	"github.com/rdkcentral/wrp-go/v5"
 	"github.com/rdkcentral/xmidt-agent/internal/pubsub"
 	"github.com/rdkcentral/xmidt-agent/internal/wrpkit"
-	"github.com/xmidt-org/wrp-go/v5"
 )
 
 var (

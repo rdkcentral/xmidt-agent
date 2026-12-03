@@ -10,8 +10,8 @@ import (
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/suite"
 
+	"github.com/rdkcentral/wrp-go/v5"
 	"github.com/rdkcentral/xmidt-agent/internal/event"
-	"github.com/xmidt-org/wrp-go/v5"
 )
 
 var TestCancelFunc event.CancelFunc = func() {}

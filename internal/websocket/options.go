@@ -10,10 +10,10 @@ import (
 	"net/http"
 	"time"
 
+	"github.com/rdkcentral/arrange/arrangehttp"
+	"github.com/rdkcentral/retry"
+	"github.com/rdkcentral/wrp-go/v5"
 	"github.com/rdkcentral/xmidt-agent/internal/event"
-	"github.com/xmidt-org/arrange/arrangehttp"
-	"github.com/xmidt-org/retry"
-	"github.com/xmidt-org/wrp-go/v5"
 )
 
 func Enabled(enabled bool) Option {

@@ -17,12 +17,12 @@ import (
 	"github.com/quic-go/quic-go"
 	"github.com/stretchr/testify/suite"
 
+	"github.com/rdkcentral/retry"
+	"github.com/rdkcentral/wrp-go/v5"
 	"github.com/rdkcentral/xmidt-agent/internal/event"
 	qc "github.com/rdkcentral/xmidt-agent/internal/quic"
 	ws "github.com/rdkcentral/xmidt-agent/internal/websocket"
 	"github.com/rdkcentral/xmidt-agent/internal/wrpkit"
-	"github.com/xmidt-org/retry"
-	"github.com/xmidt-org/wrp-go/v5"
 )
 
 type key string

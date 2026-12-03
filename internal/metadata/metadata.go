@@ -10,8 +10,8 @@ import (
 	"net/http"
 	"strings"
 
+	"github.com/rdkcentral/wrp-go/v5"
 	"github.com/rdkcentral/xmidt-agent/internal/net"
-	"github.com/xmidt-org/wrp-go/v5"
 )
 
 type Option interface {

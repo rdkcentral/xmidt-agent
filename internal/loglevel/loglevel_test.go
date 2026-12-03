@@ -9,7 +9,7 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/xmidt-org/sallust"
+	"github.com/rdkcentral/sallust"
 )
 
 func TestSetLevel(t *testing.T) {

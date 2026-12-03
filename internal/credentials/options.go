@@ -8,9 +8,9 @@ import (
 	"net/http"
 	"time"
 
+	"github.com/rdkcentral/wrp-go/v5"
 	"github.com/rdkcentral/xmidt-agent/internal/credentials/event"
 	"github.com/rdkcentral/xmidt-agent/internal/fs"
-	"github.com/xmidt-org/wrp-go/v5"
 )
 
 type optionFunc func(*Credentials) error

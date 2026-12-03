@@ -12,8 +12,8 @@ import (
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/require"
 
+	"github.com/rdkcentral/wrp-go/v5"
 	"github.com/rdkcentral/xmidt-agent/internal/wrpkit"
-	"github.com/xmidt-org/wrp-go/v5"
 )
 
 type mockLogLevel struct {
