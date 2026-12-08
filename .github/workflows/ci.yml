@@ -33,5 +33,5 @@ jobs:
       release-custom-file:  true
       release-docker:       true
       yaml-lint-skip:       false
-    tests-min-threshold: 78
+      tests-min-threshold: 78
     secrets: inherit
