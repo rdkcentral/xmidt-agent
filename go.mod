@@ -15,7 +15,7 @@ require (
 	github.com/rdkcentral/arrange v0.5.16
 	github.com/rdkcentral/eventor v1.0.55
 	github.com/rdkcentral/retry v0.0.13
-	github.com/rdkcentral/sallust v0.2.12
+	github.com/rdkcentral/sallust v0.2.13
 	github.com/rdkcentral/wrp-go/v5 v5.4.9
 	github.com/stretchr/testify v1.12.1
 	github.com/tinylib/msgp v1.6.5
