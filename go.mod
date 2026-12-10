@@ -16,7 +16,7 @@ require (
 	github.com/rdkcentral/eventor v1.0.55
 	github.com/rdkcentral/retry v0.0.13
 	github.com/rdkcentral/sallust v0.2.13
-	github.com/rdkcentral/wrp-go/v5 v5.4.9
+	github.com/rdkcentral/wrp-go/v5 v5.4.10
 	github.com/stretchr/testify v1.12.1
 	github.com/tinylib/msgp v1.6.5
 	go.nanomsg.org/mangos/v3 v3.6.0
