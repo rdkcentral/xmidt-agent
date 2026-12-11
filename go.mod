@@ -12,7 +12,7 @@ require (
 	github.com/goschtalt/yaml-decoder v0.0.1
 	github.com/goschtalt/yaml-encoder v0.0.4
 	github.com/lestrrat-go/jwx/v2 v2.1.7
-	github.com/rdkcentral/arrange v0.5.16
+	github.com/rdkcentral/arrange v0.5.17
 	github.com/rdkcentral/eventor v1.0.55
 	github.com/rdkcentral/retry v0.0.13
 	github.com/rdkcentral/sallust v0.2.13
